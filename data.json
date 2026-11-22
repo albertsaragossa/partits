@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-18",
+ "updated": "2026-11-22",
  "teams": [
   {
    "cls": "",
@@ -108,11 +108,13 @@
      "h": false,
      "rival": "Sant Andreu AE B",
      "place": "Pavelló CEM Camp del Ferro",
-     "geo": "41.42699959,2.1926235"
+     "geo": "41.42699959,2.1926235",
+     "gf": 7,
+     "gc": 0
     },
     {
      "d": "2026-11-28",
-     "t": "10:15",
+     "t": "11:30",
      "h": true,
      "rival": "Col. Santo Ángel/CCR-Baixsud de Gavà B",
      "place": "Pavelló CEM Bac de Roda",
