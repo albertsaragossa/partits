@@ -19,6 +19,8 @@ La FCF no permet que altres webs llegeixin el seu calendari, així que els dos e
 - **Canvi d’hora o de pista:** modifica `d` (data), `t` (hora), `place` (pista) o `geo` (coordenades per al mapa).
 - **Ainet** (`ainet.json`): cada partit té `d`, `t`, `h` (`true` si juga a casa), `rival`, `place`, `addr` i `blurb` (la frase).
 - **Un altre equip:** copia un d’aquests fitxers a `data/teams/` i canvia’n les dades.
+- **Botó de classificació:** és el camp `classificacio` de `roc.json`. Si canvia l’adreça de la classificació, edita-la aquí.
+- **Icona de la capçalera:** es carrega de `/icons/calendari-partits.svg` del lloc principal (la carpeta `icons` del repositori principal). Si la icona té un altre nom o extensió, canvia’n la ruta a `index.html`.
 - Si algun dia hi ha una font de calendari que es pugui llegir (un `.ics` públic), es pot posar al camp `ics` del fitxer de l’equip i el script el llegirà sol.
 
 ## A tenir en compte
