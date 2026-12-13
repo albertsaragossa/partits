@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-13",
  "teams": [
   {
    "cls": "",
@@ -128,7 +128,9 @@
      "h": false,
      "rival": "Bufala CF A",
      "place": "Pavelló CEM Montigalà",
-     "geo": "41.453217,2.223782"
+     "geo": "41.453217,2.223782",
+     "gf": 3,
+     "gc": 2
     },
     {
      "d": "2026-12-19",
